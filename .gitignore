@@ -1,0 +1,10 @@
+# build output
+/bin/
+/obj/
+
+# converted files
+*.chm
+*.chw
+
+# local style
+/styles/github.css
